@@ -1,0 +1,526 @@
+.ptl-contact-page {
+  position: relative;
+  padding: 100px 0;
+  background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.ptl-contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) 380px;
+  gap: 56px;
+  align-items: start;
+}
+
+/* =========================
+   LEFT CARD
+========================= */
+
+.ptl-contact-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: 42px;
+  border-radius: 28px;
+
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 1),
+      rgba(252, 252, 252, 1));
+
+  border: 1px solid rgba(15, 23, 42, 0.08);
+
+  transition:
+    border-color 260ms ease,
+    transform 260ms ease;
+}
+
+.ptl-contact-card::before {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(circle at top right,
+      rgba(200, 16, 46, 0.04),
+      transparent 28%);
+
+  pointer-events: none;
+}
+
+.ptl-contact-card:hover {
+  border-color: rgba(200, 16, 46, 0.16);
+}
+
+.ptl-contact-card-top {
+  margin-bottom: 34px;
+}
+
+/* =========================
+   TITLE EFFECT
+========================= */
+
+.ptl-contact-title-effect {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+
+  line-height: 1.1;
+}
+
+.ptl-contact-title-effect span {
+  position: relative;
+  display: inline-block;
+  z-index: 2;
+
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1;
+
+  letter-spacing: -0.04em;
+
+  color: var(--ptl-text-dark);
+
+  font-family: var(--ptl-font-serif);
+}
+
+/* moving light */
+
+.ptl-contact-title-effect::after {
+  content: '';
+
+  position: absolute;
+
+  top: -20%;
+  left: -140%;
+
+  width: 70%;
+  height: 160%;
+
+  background:
+    linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.15) 20%,
+      rgba(255, 255, 255, 0.9) 50%,
+      rgba(255, 255, 255, 0.15) 80%,
+      transparent 100%);
+
+  transform: skewX(-25deg);
+
+  animation: ptlTitleShine 4s linear infinite;
+
+  pointer-events: none;
+}
+
+@keyframes ptlTitleShine {
+
+  0% {
+    left: -140%;
+  }
+
+  100% {
+    left: 160%;
+  }
+}
+
+/* =========================
+   FORM
+========================= */
+
+.ptl-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ptl-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.ptl-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ptl-input-group label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.ptl-input-group input,
+.ptl-input-group textarea,
+.ptl-input-group select {
+  width: 100%;
+  min-height: 56px;
+
+  padding: 0 18px;
+
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+
+  background: #ffffff;
+
+  outline: none;
+
+  font-size: 0.95rem;
+  color: var(--ptl-text-dark);
+
+  transition:
+    border-color 220ms ease,
+    background 220ms ease,
+    transform 220ms ease;
+}
+
+.ptl-input-group textarea {
+  resize: none;
+  padding-top: 18px;
+  min-height: 170px;
+}
+
+.ptl-input-group input:hover,
+.ptl-input-group textarea:hover,
+.ptl-input-group select:hover {
+  border-color: rgba(200, 16, 46, 0.18);
+}
+
+.ptl-input-group input:focus,
+.ptl-input-group textarea:focus,
+.ptl-input-group select:focus {
+  border-color: rgba(200, 16, 46, 0.5);
+  background: #fffdfd;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.ptl-btn-wrapper {
+  padding-top: 6px;
+}
+
+.ptl-submit-btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  height: 56px;
+  padding: 0 34px;
+
+  border: none;
+  border-radius: 16px;
+
+  background: var(--ptl-crimson);
+
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition:
+    transform 240ms ease,
+    background 240ms ease;
+}
+
+.ptl-submit-btn::before {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.22),
+      transparent);
+
+  transform: translateX(-100%);
+  transition: transform 700ms ease;
+}
+
+.ptl-submit-btn::after {
+  content: '';
+
+  position: absolute;
+  inset: 1px;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(180deg,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+
+  opacity: 0.7;
+
+  pointer-events: none;
+}
+
+.ptl-submit-btn:hover::before {
+  transform: translateX(100%);
+}
+
+.ptl-submit-btn:hover {
+  background: var(--ptl-crimson-dark);
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.ptl-contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 10px;
+}
+
+.ptl-info-card {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  padding: 0 0 22px;
+
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+
+  transition:
+    border-color 240ms ease,
+    transform 240ms ease;
+}
+
+.ptl-info-card:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ptl-info-card::before {
+  content: '';
+
+  position: absolute;
+  left: -14px;
+  top: 0;
+
+  width: 2px;
+  height: 0;
+
+  background: var(--ptl-crimson);
+
+  transition: height 260ms ease;
+}
+
+.ptl-info-card:hover::before {
+  height: 100%;
+}
+
+.ptl-info-card:hover {
+  border-color: rgba(200, 16, 46, 0.18);
+  transform: translateX(4px);
+}
+
+.ptl-info-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(200, 16, 46, 0.05);
+
+  color: var(--ptl-crimson);
+
+  transition:
+    background 220ms ease,
+    transform 220ms ease;
+}
+
+.ptl-info-card:hover .ptl-info-icon {
+  transform: scale(1.04);
+  background: rgba(200, 16, 46, 0.09);
+}
+
+.ptl-info-card h4 {
+  margin-bottom: 10px;
+
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+
+  color: var(--ptl-crimson);
+
+  transition: color 220ms ease;
+}
+
+.ptl-info-card:hover h4 {
+  color: var(--ptl-crimson-dark);
+}
+
+.ptl-info-card p,
+.ptl-info-card a {
+  font-size: 0.96rem;
+  line-height: 1.7;
+
+  color: #334155;
+
+  text-decoration: none;
+}
+
+.ptl-info-card a:hover {
+  color: var(--ptl-crimson);
+}
+
+/* =========================
+   MAP
+========================= */
+
+.ptl-map-section {
+  position: relative;
+
+  margin-top: 64px;
+  height: 460px;
+
+  overflow: hidden;
+
+  border-radius: 28px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.ptl-map-section::before {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  z-index: 2;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(180deg,
+      rgba(255, 255, 255, 0.02),
+      transparent);
+
+  pointer-events: none;
+}
+
+/* =========================
+   SUCCESS
+========================= */
+
+.ptl-success-box {
+  min-height: 360px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  text-align: center;
+}
+
+.ptl-success-icon {
+  width: 72px;
+  height: 72px;
+
+  margin-bottom: 20px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(200, 16, 46, 0.08);
+
+  color: var(--ptl-crimson);
+}
+
+.ptl-success-box h3 {
+  font-size: 2rem;
+  font-family: var(--ptl-font-serif);
+  color: var(--ptl-text-dark);
+}
+
+.ptl-success-box p {
+  margin-top: 12px;
+  color: var(--ptl-text-muted);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1180px) {
+
+  .ptl-contact-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ptl-contact-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .ptl-contact-page {
+    padding: 80px 0;
+  }
+
+  .ptl-contact-card {
+    padding: 28px;
+    border-radius: 22px;
+  }
+
+  .ptl-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ptl-map-section {
+    height: 360px;
+    border-radius: 22px;
+  }
+}
+
+@media (max-width: 640px) {
+
+  .ptl-contact-card {
+    padding: 22px;
+  }
+
+  .ptl-contact-title-effect span {
+    font-size: 2rem;
+  }
+
+  .ptl-submit-btn {
+    width: 100%;
+  }
+
+  .ptl-input-group input,
+  .ptl-input-group textarea,
+  .ptl-input-group select {
+    border-radius: 14px;
+  }
+}

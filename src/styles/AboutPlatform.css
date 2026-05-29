@@ -1,0 +1,35 @@
+/* ==========================================================================
+   ADAPTIVE PLATFORM SECTION MODULE ARCHITECTURE - AboutPlatform.css
+   ========================================================================== */
+
+/* Premium Soft Elevation Matrix (As seen in the screenshot) */
+.ptl-platform-card {
+  background: var(--ptl-surface);
+  border-radius: 32px;
+  box-shadow: 
+    0 30px 80px rgba(15, 15, 15, 0.04),
+    0 4px 12px rgba(0, 0, 0, 0.01);
+  border: 1px solid rgba(20, 20, 20, 0.04);
+}
+
+/* Typography Overrides for Exact Match */
+.ptl-serif-title {
+  font-family: var(--ptl-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.ptl-sans-badge {
+  font-family: var(--ptl-font-sans);
+  letter-spacing: 0.08em;
+}
+
+/* Arrow Hover Motion Accelerator */
+.ptl-arrow-move {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ptl-btn-hover:hover .ptl-arrow-move {
+  transform: translate(3px, -3px);
+}

@@ -1,0 +1,129 @@
+.ptl-floating-nav-container {
+  will-change: transform, backdrop-filter;
+  transform: translateZ(0);
+}
+
+.ptl-glass-surface {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  backdrop-filter: blur(20px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.03),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+.ptl-dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px) scale(0.98);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.ptl-dropdown-trigger:hover .ptl-dropdown-menu,
+.ptl-dropdown-menu:hover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.ptl-nav-active {
+  color: var(--ptl-crimson) !important;
+  font-weight: 700;
+  position: relative;
+}
+
+.ptl-nav-active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 999px;
+  background-color: var(--ptl-crimson);
+}
+
+.ptl-badge-ping {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background: var(--ptl-crimson);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #fff;
+}
+
+.ptl-mobile-blur {
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  background-color: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.ptl-mobile-menu {
+  animation: ptlMobileMenu 0.28s ease;
+}
+
+@keyframes ptlMobileMenu {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ptl-logo-primary {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.ptl-logo-secondary {
+  height: 34px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .ptl-logo-primary {
+    height: 52px;
+  }
+
+  .ptl-logo-secondary {
+    height: 42px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ptl-logo-primary {
+    height: 100px;
+  }
+
+  .ptl-logo-secondary {
+    height: 75px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ptl-logo-primary {
+    height: 34px;
+  }
+
+  .ptl-logo-secondary {
+    height: 26px;
+  }
+}
