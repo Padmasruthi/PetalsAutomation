@@ -1,18 +1,12 @@
-/* ==========================================================================
-   ADAPTIVE PLATFORM SECTION MODULE ARCHITECTURE - AboutPlatform.css
-   ========================================================================== */
-
-/* Premium Soft Elevation Matrix (As seen in the screenshot) */
-.ptl-platform-card {
+/* .ptl-platform-card {
   background: var(--ptl-surface);
   border-radius: 32px;
-  box-shadow: 
+  box-shadow:
     0 30px 80px rgba(15, 15, 15, 0.04),
     0 4px 12px rgba(0, 0, 0, 0.01);
   border: 1px solid rgba(20, 20, 20, 0.04);
 }
 
-/* Typography Overrides for Exact Match */
 .ptl-serif-title {
   font-family: var(--ptl-font-serif);
   font-style: italic;
@@ -25,11 +19,216 @@
   letter-spacing: 0.08em;
 }
 
-/* Arrow Hover Motion Accelerator */
 .ptl-arrow-move {
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .ptl-btn-hover:hover .ptl-arrow-move {
   transform: translate(3px, -3px);
+} */
+
+.ptl-platform-card {
+
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at top left,
+      rgba(200, 16, 46, .05),
+      transparent 35%),
+
+    linear-gradient(180deg,
+      rgba(255, 255, 255, .96),
+      rgba(252, 251, 250, 1));
+
+  border: 1px solid var(--ptl-border);
+
+  border-radius: 34px;
+
+  box-shadow:
+    0 28px 70px rgba(15, 15, 15, .05);
+
+  transition:
+    transform .45s cubic-bezier(.16, 1, .3, 1),
+    box-shadow .45s ease;
+}
+
+.ptl-platform-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 42px 90px rgba(15, 15, 15, .08);
+}
+
+/* ======================= */
+
+.ptl-serif-title {
+
+  font-family: var(--ptl-font-serif);
+
+  font-weight: 400;
+
+  letter-spacing: -.05em;
+
+  line-height: .95;
+
+  color: var(--ptl-text-dark);
+
+  margin: 0;
+}
+
+.ptl-sans-badge {
+
+  font-family: var(--ptl-font-mono);
+
+  letter-spacing: .18em;
+
+  color: var(--ptl-crimson);
+}
+
+/* ======================= */
+
+.ptl-platform-card p {
+
+  color: var(--ptl-text-muted);
+
+  line-height: 1.8;
+}
+
+/* ======================= */
+
+.ptl-platform-card img {
+
+  display: block;
+
+  width: 100%;
+
+  border-radius: 24px;
+
+  transition:
+    transform .8s cubic-bezier(.16, 1, .3, 1),
+    box-shadow .4s ease;
+}
+
+.ptl-platform-card:hover img {
+
+  transform: scale(1.04);
+}
+
+/* image wrapper */
+
+.ptl-platform-card .relative {
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  background: #fff;
+
+  border: 1px solid rgba(0, 0, 0, .06);
+
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, .08);
+}
+
+/* ======================= */
+
+.ptl-btn-hover {
+
+  position: relative;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: var(--ptl-text-dark);
+
+  border-bottom: 2px solid var(--ptl-text-dark);
+
+  transition:
+    color .35s ease,
+    border-color .35s ease;
+}
+
+.ptl-btn-hover::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -2px;
+
+  width: 0;
+
+  height: 2px;
+
+  background: var(--ptl-crimson);
+
+  transition: width .35s ease;
+}
+
+.ptl-btn-hover:hover {
+
+  color: var(--ptl-crimson);
+
+  border-color: transparent;
+}
+
+.ptl-btn-hover:hover::after {
+
+  width: 100%;
+}
+
+.ptl-arrow-move {
+
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1);
+}
+
+.ptl-btn-hover:hover .ptl-arrow-move {
+
+  transform: translate(5px, -5px);
+}
+
+/* ======================= */
+
+@media(max-width:1024px) {
+
+  .ptl-platform-card {
+
+    border-radius: 28px;
+  }
+
+}
+
+@media(max-width:768px) {
+
+  .ptl-platform-card {
+
+    border-radius: 24px;
+  }
+
+  .ptl-platform-card .relative {
+
+    margin-top: 10px;
+  }
+
+  .ptl-serif-title {
+
+    line-height: 1;
+  }
+
+}
+
+@media(max-width:480px) {
+
+  .ptl-platform-card {
+
+    border-radius: 20px;
+  }
+
 }

@@ -9,7 +9,7 @@ import StudentPathway from '../components/modules/StudentPathway';
 import InfrastructurePartner from '../components/modules/InfrastructurePartner';
 import RecognizedSection from '../components/modules/RecognizedSection';
 import SoftwareOrchestration from '../components/modules/SoftwareOrchestration';
-import ScaleAndDeployment from '../components/modules/ScaleAndDeployment';
+// import ScaleAndDeployment from '../components/modules/ScaleAndDeployment';
 
 function LandingPage() {
     return (
@@ -27,7 +27,7 @@ function LandingPage() {
             <InfrastructurePartner />
             <RecognizedSection />
             <SoftwareOrchestration />
-            <ScaleAndDeployment />
+            {/* <ScaleAndDeployment /> */}
 
         </main>
     );

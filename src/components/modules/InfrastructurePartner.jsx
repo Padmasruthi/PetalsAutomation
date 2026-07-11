@@ -38,36 +38,36 @@ export default function InfrastructurePartner() {
     }
   ];
 
-  const ecosystemHighlights = [
-    {
-      id: 1,
-      icon: <Cpu className="ptl-orbit-icon-core" />,
-      title: "Future Ready",
-      desc:
-        "Aligned with automation, data, AI, robotics, and human-centered systems."
-    },
-    {
-      id: 2,
-      icon: <GraduationCap className="ptl-orbit-icon-core" />,
-      title: "Applied Learning",
-      desc:
-        "Hands-on learning, skill development, interdisciplinary practice, and innovation culture."
-    },
-    {
-      id: 3,
-      icon: <Radio className="ptl-orbit-icon-core" />,
-      title: "AI-native",
-      desc:
-        "Students experience AI through real workflows, connected systems, and applied tools."
-    },
-    {
-      id: 4,
-      icon: <Layers className="ptl-orbit-icon-core" />,
-      title: "Scale",
-      desc:
-        "Architected for one classroom, a department, a multi-campus rollout, or public education programs."
-    }
-  ];
+  // const ecosystemHighlights = [
+  //   {
+  //     id: 1,
+  //     icon: <Cpu className="ptl-orbit-icon-core" />,
+  //     title: "Future Ready",
+  //     desc:
+  //       "Aligned with automation, data, AI, robotics, and human-centered systems."
+  //   },
+  //   {
+  //     id: 2,
+  //     icon: <GraduationCap className="ptl-orbit-icon-core" />,
+  //     title: "Applied Learning",
+  //     desc:
+  //       "Hands-on learning, skill development, interdisciplinary practice, and innovation culture."
+  //   },
+  //   {
+  //     id: 3,
+  //     icon: <Radio className="ptl-orbit-icon-core" />,
+  //     title: "AI-native",
+  //     desc:
+  //       "Students experience AI through real workflows, connected systems, and applied tools."
+  //   },
+  //   {
+  //     id: 4,
+  //     icon: <Layers className="ptl-orbit-icon-core" />,
+  //     title: "Scale",
+  //     desc:
+  //       "Architected for one classroom, a department, a multi-campus rollout, or public education programs."
+  //   }
+  // ];
 
   return (
     <section className="ptl-orbit-infrastructure-shell">
@@ -171,7 +171,7 @@ export default function InfrastructurePartner() {
 
         </div>
 
-        <div className="ptl-orbit-feature-system-grid">
+        {/* <div className="ptl-orbit-feature-system-grid">
 
           {ecosystemHighlights.map((item) => (
             <div
@@ -204,7 +204,7 @@ export default function InfrastructurePartner() {
             </div>
           ))}
 
-        </div>
+        </div> */}
 
       </div>
 

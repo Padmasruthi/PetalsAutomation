@@ -1,14 +1,9 @@
-/* ==========================================================================
-   THE DIGITAL LAYER - SOFTWARE ORCHESTRATION ENGINE - SoftwareOrchestration.css
-   ========================================================================== */
-
 .ptl-serif-display {
   font-family: var(--ptl-font-serif);
   font-weight: 500;
   letter-spacing: -0.02em;
 }
 
-/* Section Wrapper Base Layout Canvas */
 .ptl-orchestrate-section {
   position: relative;
   background-color: #FAFAFA;
@@ -16,17 +11,14 @@
   width: 100%;
 }
 
-/* Decorative Background Grid Pattern System */
 .ptl-orchestrate-bg-grid {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
   background-size: 50px 50px;
   z-index: 1;
 }
 
-/* Flexible Card Flex/Grid Track Row Wrapper System */
 .ptl-software-canvas-track {
   display: flex;
   flex-direction: column;
@@ -39,14 +31,10 @@
 @media (min-width: 1024px) {
   .ptl-software-canvas-track {
     flex-direction: row;
-    align-items: stretch; /* Forces equal heights automatically across siblings */
+    align-items: stretch;
     justify-content: space-between;
   }
 }
-
-/* ==========================================================================
-   PREMIUM ASYMMETRIC CARD DECK ARCHITECTURE 
-   ========================================================================== */
 
 .ptl-software-card-node {
   background: #FFFFFF;
@@ -63,21 +51,14 @@
 }
 
 @media (min-width: 1024px) {
-  /* Mapped flex basis ratios to prevent default full-width stretching */
   .ptl-software-card-node {
-    flex: 1 1 32%; 
+    flex: 1 1 32%;
     padding: 2.75rem 2.5rem;
   }
-  
-  /* Give the signature tool card a slightly prominent structural accent */
+
   .ptl-software-card-node.dark-variant {
     flex: 1 1 36%;
   }
-}
-
-/* Theme Variant Color Controls */
-.ptl-software-card-node.light-variant {
-  background: #FFFFFF;
 }
 
 .ptl-software-card-node.dark-variant {
@@ -86,24 +67,9 @@
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 }
 
-/* Elegant Dynamic Lift Up Micro Animation Hover Rules */
 .ptl-software-card-node:hover {
   transform: translateY(-10px);
 }
-
-.ptl-software-card-node.light-variant:hover {
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.06);
-  border-color: rgba(239, 68, 68, 0.2);
-}
-
-.ptl-software-card-node.dark-variant:hover {
-  box-shadow: 0 30px 60px rgba(239, 68, 68, 0.16);
-  border-color: rgba(239, 68, 68, 0.4);
-}
-
-/* ==========================================================================
-   LIVE MOCKED INTERACTIVE INTERFACE VIEWPORTS
-   ========================================================================== */
 
 .ptl-mock-viewport {
   width: 100%;
@@ -114,7 +80,6 @@
   overflow: hidden;
 }
 
-/* 1. CodeCraft Block Logic Interface */
 .ptl-mock-viewport.codecraft-canvas {
   background: #F3F4F6;
   border: 1px solid rgba(0, 0, 0, 0.04);
@@ -131,10 +96,9 @@
   font-weight: 700;
   color: #FFFFFF;
   width: max-content;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
-/* 2. Pramoj Terminal Code Interface */
 .ptl-mock-viewport.pramoj-terminal {
   background: #1E2530;
   border: 1px solid rgba(255, 255, 255, 0.05);
@@ -148,7 +112,6 @@
   display: inline-block;
 }
 
-/* 3. Spell IoT Premium Dashboard Visualizer Widget */
 .ptl-mock-viewport.spell-telemetry-panel {
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(255, 255, 255, 0.07);
@@ -157,21 +120,12 @@
   gap: 1.5rem;
 }
 
-/* Micro Metric Bar Loops */
 .ptl-telemetry-bar {
   width: 8px;
   border-radius: 4px;
   background-color: rgba(255, 255, 255, 0.1);
   transition: transform 0.3s ease;
 }
-
-.ptl-software-card-node:hover .ptl-telemetry-bar {
-  transform: scaleY(1.15);
-}
-
-/* ==========================================================================
-   TYPOGRAPHY ANCHOR LINKS FOOTER INTERFACES
-   ========================================================================== */
 
 .ptl-explore-trigger-link {
   display: inline-flex;
@@ -185,10 +139,168 @@
   margin-top: auto;
 }
 
-.light-variant .ptl-explore-trigger-link { color: #11141A; }
-.dark-variant .ptl-explore-trigger-link { color: #FFFFFF; }
+.light-variant .ptl-explore-trigger-link {
+  color: #11141A;
+}
 
-.ptl-software-card-node:hover .ptl-explore-trigger-link {
-  color: #EF4444 !important;
-  gap: 0.75rem;
+.dark-variant .ptl-explore-trigger-link {
+  color: #FFFFFF;
+}
+
+.ptl-scale-deployment-wrapper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: radial-gradient(circle at top left, rgba(149, 0, 35, 0.18), transparent 28%), radial-gradient(circle at bottom right, rgba(0, 102, 255, 0.14), transparent 30%), #050816;
+  color: #fff;
+}
+
+.ptl-grid-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.05;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 90px 90px;
+  mask-image: radial-gradient(circle at center, black 20%, transparent 90%);
+}
+
+.ptl-ambient-glow {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.glow-top-left {
+  width: 480px;
+  height: 480px;
+  top: -180px;
+  left: -120px;
+  background: rgba(255, 0, 76, 0.18);
+}
+
+.glow-top-center {
+  width: 420px;
+  height: 420px;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 0, 68, 0.08);
+}
+
+.glow-bottom-right {
+  width: 500px;
+  height: 500px;
+  bottom: -200px;
+  right: -120px;
+  background: rgba(0, 140, 255, 0.14);
+}
+
+.ptl-cta-section {
+  position: relative;
+  z-index: 10;
+  min-height: 75vh;
+  padding: 120px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ptl-cta-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(180, 0, 50, 0.22), transparent 70%);
+  filter: blur(120px);
+}
+
+.ptl-conversation-cta-center {
+  position: relative;
+  z-index: 5;
+  max-width: 760px;
+  width: 100%;
+  text-align: center;
+}
+
+.ptl-main-heading {
+  font-size: 50px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  color: #f8f8f8;
+  font-family: Georgia, serif;
+  margin-bottom: 28px;
+  animation: fadeUp 1s ease;
+}
+
+.ptl-main-description {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.62);
+  animation: fadeUp 1.2s ease;
+}
+
+.ptl-btn-action-trigger {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 42px;
+  padding: 16px 34px;
+  border: none;
+  border-radius: 999px;
+  background: #fff;
+  color: #0b0d11;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 40px rgba(255, 255, 255, 0.14);
+}
+
+.ptl-btn-action-trigger span {
+  position: relative;
+  z-index: 2;
+}
+
+.ptl-btn-action-trigger::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #9D0E25;
+  transform: translateX(-100%);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 1;
+}
+
+.ptl-btn-action-trigger:hover::before {
+  transform: translateX(0);
+}
+
+.ptl-btn-action-trigger:hover {
+  color: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 55px rgba(157, 14, 37, 0.35);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

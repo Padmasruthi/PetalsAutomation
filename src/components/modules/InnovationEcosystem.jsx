@@ -1,104 +1,149 @@
-import React from 'react';
-import { Section, Container } from '../layout/BaseLayout';
+// import React from "react";
+// import { Section, Container } from "../layout/BaseLayout";
+// import innovationEcosystem from "../../assets/images/landingPage/innovative_ecosystem.jpg";
+
+// export const InnovationEcosystem = () => {
+//   return (
+//     <Section variant="light" id="innovation-ecosystem">
+//       <Container>
+//         <div className="ptl-eco-header-center ptl-reveal-on-scroll">
+//           <h2 className="ptl-eco-headline">We build innovation ecosystems</h2>
+//         </div>
+
+//         <div className="ptl-eco-sequence-line">
+//           {[
+//             {
+//               label: "Discover",
+//               desc: "Learning goals, environment, and long-term requirements",
+//             },
+//             {
+//               label: "Architect",
+//               desc: "A connected learning infrastructure blueprint built around outcomes",
+//             },
+//             {
+//               label: "Deploy",
+//               desc: "Physical systems, connected devices, and active learning tools",
+//             },
+//             {
+//               label: "Integrate",
+//               desc: "Digital layers, content systems, and visibility across the ecosystem",
+//             },
+//             {
+//               label: "Enable",
+//               desc: "Educator confidence, operational clarity, and classroom readiness",
+//             },
+//             {
+//               label: "Evolve",
+//               desc: "Support cycles, upgrades, content updates, and ecosystem growth",
+//             },
+//           ].map((step, idx) => (
+//             <div
+//               key={step.label}
+//               className={`ptl-eco-step-node ptl-reveal-on-scroll ptl-delay-${idx + 1}`}
+//             >
+//               <span className="ptl-eco-step-label">{step.label}</span>
+//               <p className="ptl-eco-step-desc">{step.desc}</p>
+//             </div>
+//           ))}
+//         </div>
+//       </Container>
+//     </Section>
+//   );
+// };
+
+import React from "react";
+import { Section, Container } from "../layout/BaseLayout";
+import innovationEcosystem from "../../assets/images/landingPage/innovative_ecosystem.jpg";
 
 export const InnovationEcosystem = () => {
-    return (
-        <Section variant="light" id="innovation-ecosystem">
-            <Container>
+  return (
+    <Section variant="light" id="innovation-ecosystem">
+      <Container>
+        <div className="ptl-eco-header-center ptl-reveal-on-scroll">
+          <h2 className="ptl-eco-headline">We build innovation ecosystems</h2>
+        </div>
 
-                {/* Top Centered Context Headers */}
-                <div className="ptl-eco-header-center ptl-reveal-on-scroll">
-                    <span className="ptl-eco-eyebrow">Learning Infrastructure</span>
-                    <h2 className="ptl-eco-headline">We build innovation ecosystems</h2>
-                    <p className="ptl-eco-description">
-                        Vertically integrated learning ecosystems connecting infrastructure, technology,
-                        curriculum, enablement, and real-world application into one continuous learning experience.
-                    </p>
-                </div>
+        {/* Premium Image Banner */}
+        <div className="ptl-eco-image-wrapper ptl-reveal-on-scroll ptl-delay-1">
+          <img
+            src={innovationEcosystem}
+            alt="Innovation Ecosystem"
+            className="ptl-eco-image"
+          />
 
-                {/* Dual Deck Master Workspace Grid Structure */}
-                <div className="ptl-eco-split-deck">
+          <div className="ptl-eco-overlay" />
 
-                    {/* Left Element Card Box Section */}
-                    <div className="ptl-eco-poster-card ptl-reveal-on-scroll ptl-delay-1">
-                        <div className="ptl-eco-poster-placeholder">Placeholder</div>
+          {/* Floating Stats */}
+          {/* <div className="ptl-eco-floating-stats">
+            <div className="ptl-eco-stat-card">
+              <h4>120+</h4>
+              <span>Innovation Labs</span>
+            </div>
 
-                        <h3 className="ptl-eco-poster-title">
-                            From empty space to<br />active learning system
-                        </h3>
-                        <p className="ptl-eco-poster-desc">
-                            Space planning, workstations, device networking, applied systems, educator onboarding,
-                            and ongoing support are deployed as one coordinated program.
-                        </p>
+            <div className="ptl-eco-stat-card">
+              <h4>50K+</h4>
+              <span>Students Impacted</span>
+            </div>
+          </div> */}
 
-                        <div className="ptl-eco-poster-badge-box">
-                            <span className="ptl-eco-badge-tag">Deployment Stack</span>
-                            <p className="ptl-eco-badge-text">
-                                Physical design + digital systems + curriculum mapping + educator enablement
-                            </p>
-                        </div>
-                    </div>
+          {/* Glass Content */}
+          {/* <div className="ptl-eco-content-card">
+            <span className="ptl-eco-chip">Integrated Learning Ecosystem</span>
 
-                    {/* Right Core Interactive Rows Section Stack */}
-                    <div className="ptl-eco-rows-stack">
-                        {[
-                            {
-                                title: 'Physical Spaces',
-                                desc: 'Spaces designed for safe, flexible, hands-on learning'
-                            },
-                            {
-                                title: 'Integrated Systems',
-                                desc: 'Integrated tools, live data, and applied experimentation in one environment'
-                            },
-                            {
-                                title: 'Applied Experiences',
-                                desc: 'Building, testing, and iterating through guided hands-on work'
-                            },
-                            {
-                                title: 'Enablement Layer',
-                                desc: 'Learning resources, educator workflows, and digital support working together'
-                            },
-                            {
-                                title: 'Lifecycle Evolve',
-                                desc: 'Support cycles, upgrades, documentation, and ongoing support for long-term adoption'
-                            }
-                        ].map((item, idx) => (
-                            <div
-                                key={item.title}
-                                className={`ptl-eco-list-item ptl-reveal-on-scroll ptl-delay-${idx + 1}`}
-                            >
-                                <div className="ptl-eco-item-dot" />
-                                <div className="ptl-eco-item-text-node">
-                                    <h4 className="ptl-eco-item-title">{item.title}</h4>
-                                    <p className="ptl-eco-item-desc">{item.desc}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+            <h3>
+              Building Future-Ready
+              <br />
+              Learning Spaces
+            </h3>
 
-                </div>
+            <p>
+              We design complete innovation ecosystems by combining
+              infrastructure, connected technologies, digital platforms,
+              curriculum integration, and long-term support into one seamless
+              learning experience.
+            </p>
+          </div> */}
+        </div>
 
-                {/* Bottom Horizontal Sequential Track Blocks Line */}
-                <div className="ptl-eco-sequence-line">
-                    {[
-                        { label: 'Discover', desc: 'Learning goals, environment, and long-term requirements' },
-                        { label: 'Architect', desc: 'A connected learning infrastructure blueprint built around outcomes' },
-                        { label: 'Deploy', desc: 'Physical systems, connected devices, and active learning tools' },
-                        { label: 'Integrate', desc: 'Digital layers, content systems, and visibility across the ecosystem' },
-                        { label: 'Enable', desc: 'Educator confidence, operational clarity, and classroom readiness' },
-                        { label: 'Evolve', desc: 'Support cycles, upgrades, content updates, and ecosystem growth' }
-                    ].map((step, idx) => (
-                        <div
-                            key={step.label}
-                            className={`ptl-eco-step-node ptl-reveal-on-scroll ptl-delay-${idx + 1}`}
-                        >
-                            <span className="ptl-eco-step-label">{step.label}</span>
-                            <p className="ptl-eco-step-desc">{step.desc}</p>
-                        </div>
-                    ))}
-                </div>
+        {/* Timeline */}
+        <div className="ptl-eco-sequence-line">
+          {[
+            {
+              label: "Discover",
+              desc: "Learning goals, environment, and long-term requirements",
+            },
+            {
+              label: "Architect",
+              desc: "A connected learning infrastructure blueprint built around outcomes",
+            },
+            {
+              label: "Deploy",
+              desc: "Physical systems, connected devices, and active learning tools",
+            },
+            {
+              label: "Integrate",
+              desc: "Digital layers, content systems, and visibility across the ecosystem",
+            },
+            {
+              label: "Enable",
+              desc: "Educator confidence, operational clarity, and classroom readiness",
+            },
+            {
+              label: "Evolve",
+              desc: "Support cycles, upgrades, content updates, and ecosystem growth",
+            },
+          ].map((step, idx) => (
+            <div
+              key={step.label}
+              className={`ptl-eco-step-node ptl-reveal-on-scroll ptl-delay-${idx + 1}`}
+            >
+              <span className="ptl-eco-step-label">{step.label}</span>
 
-            </Container>
-        </Section>
-    );
+              <p className="ptl-eco-step-desc">{step.desc}</p>
+            </div>
+          ))}
+        </div>
+      </Container>
+    </Section>
+  );
 };

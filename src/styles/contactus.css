@@ -4,9 +4,6 @@
   background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
 }
 
-/* =========================
-   LAYOUT
-========================= */
 
 .ptl-contact-layout {
   display: grid;
@@ -14,10 +11,6 @@
   gap: 56px;
   align-items: start;
 }
-
-/* =========================
-   LEFT CARD
-========================= */
 
 .ptl-contact-card {
   position: relative;
@@ -59,10 +52,6 @@
   margin-bottom: 34px;
 }
 
-/* =========================
-   TITLE EFFECT
-========================= */
-
 .ptl-contact-title-effect {
   position: relative;
   display: inline-block;
@@ -85,8 +74,6 @@
 
   font-family: var(--ptl-font-serif);
 }
-
-/* moving light */
 
 .ptl-contact-title-effect::after {
   content: '';
@@ -124,11 +111,6 @@
     left: 160%;
   }
 }
-
-/* =========================
-   FORM
-========================= */
-
 .ptl-contact-form {
   display: flex;
   flex-direction: column;
@@ -197,10 +179,6 @@
   border-color: rgba(200, 16, 46, 0.5);
   background: #fffdfd;
 }
-
-/* =========================
-   BUTTON
-========================= */
 
 .ptl-btn-wrapper {
   padding-top: 6px;
@@ -276,11 +254,6 @@
 .ptl-submit-btn:hover {
   background: var(--ptl-crimson-dark);
 }
-
-/* =========================
-   RIGHT SIDE
-========================= */
-
 .ptl-contact-right {
   display: flex;
   flex-direction: column;
@@ -390,10 +363,6 @@
   color: var(--ptl-crimson);
 }
 
-/* =========================
-   MAP
-========================= */
-
 .ptl-map-section {
   position: relative;
 
@@ -423,10 +392,6 @@
 
   pointer-events: none;
 }
-
-/* =========================
-   SUCCESS
-========================= */
 
 .ptl-success-box {
   min-height: 360px;
@@ -467,9 +432,6 @@
   color: var(--ptl-text-muted);
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
 
 @media (max-width: 1180px) {
 

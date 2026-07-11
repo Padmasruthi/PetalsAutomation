@@ -24,7 +24,6 @@
   --ptl-font-mono: 'JetBrains Mono', Consolas, monospace;
 }
 
-/* Master Root Global Layout Variables Config mapping metrics updates */
 .ptl-wrapper-core {
   box-sizing: border-box;
   background-color: var(--ptl-bg);
@@ -40,7 +39,6 @@
   isolation: isolate;
   overflow-x: hidden;
   overflow-y: auto;
-  /* Fixes choppy scrolling behaviour by forcing single viewport tracking */
 }
 
 .ptl-wrapper-core *,
@@ -62,9 +60,6 @@
   pointer-events: none;
 }
 
-/* ==========================================================================
-   High-End Commercial Website Scroll Animation Layer (Modern CSS Solution)
-   ========================================================================== */
 @keyframes ptlScrollLinearReveal {
   from {
     opacity: 0;
@@ -78,7 +73,6 @@
 }
 
 .ptl-scroll-reveal-container {
-  /* Ultra-smooth real time fade-in and subtle slide as user scrolls */
   animation: ptlScrollLinearReveal linear both;
   animation-timeline: view();
   animation-range: entry 4% cover 32%;

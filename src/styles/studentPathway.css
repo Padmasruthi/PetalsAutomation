@@ -1,21 +1,16 @@
-/* ==========================================================================
-   STUDENT JOURNEY PATHWAY ARCHITECTURE - studentPathway.css
-   ========================================================================== */
-
 .ptl-serif-display {
   font-family: var(--ptl-font-serif);
   font-weight: 500;
   letter-spacing: -0.02em;
 }
 
-/* Horizontal Scroll Container Core */
 .ptl-pathway-scroll-mesh {
   display: flex;
   overflow-x: auto;
   gap: 2rem;
   padding: 2.5rem 1rem;
   scroll-behavior: smooth;
-  scrollbar-width: none; /* For Firefox */
+  scrollbar-width: none;
 }
 
 .ptl-pathway-scroll-mesh::-webkit-scrollbar {

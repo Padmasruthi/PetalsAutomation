@@ -5,51 +5,49 @@ import '../../styles/studentPathway.css';
 export default function StudentPathway() {
   const scrollContainerRef = useRef(null);
 
-  // Purely parsed layout data array structure matching Screenshot (213) perfectly
   const pathwaySteps = [
     {
       id: "01",
       title: "Beginner",
-      desc: "Safe exploration, tactile kits, guided discovery, and confidence with components."
+      desc: "Safe exploration, tactile kits, and guided discovery — confidence with components built before anything else.  "
     },
     {
       id: "02",
       title: "STEM Foundations",
-      desc: "Mechanics, circuits, sensors, logic, and scientific reasoning become visible."
+      desc: "Sensors, circuits, mechanics, and logic — the building blocks of scientific reasoning made hands-on and visible."
     },
     {
       id: "03",
       title: "Robotics",
-      desc: "Movement, control, chassis systems, obstacle logic, and autonomous behavior."
+      desc: "Autonomous behavior, obstacle logic, and chassis control — movement and machine thinking introduced together."
     },
     {
       id: "04",
       title: "IoT Systems",
-      desc: "Telemetry, cloud dashboards, alerts, networks, and device-to-data thinking."
+      desc: "Cloud dashboards, telemetry, and alert networks — device-to-data thinking at institutional scale."
     },
     {
       id: "05",
       title: "Embedded AI",
-      desc: "Camera models, object recognition, edge inference, and applied machine learning."
+      desc: "Embedded AI — Object recognition, edge inference, and camera models — applied machine learning at the device."
     },
     {
       id: "06",
       title: "Edge Computing",
-      desc: "Local compute, latency-aware systems, device orchestration, and data pipelines."
+      desc: "Local compute, data pipelines, and latency-aware orchestration."
     },
     {
       id: "07",
       title: "Smart Systems",
-      desc: "Industrial protocols, simulation zones, dashboards, and cyber-physical systems."
+      desc: "Cyber-physical systems, industrial protocols, and simulation zones."
     },
     {
       id: "08",
       title: "Industry 5.0",
-      desc: "Human-machine collaboration, creativity, automation ethics, and workforce readiness."
+      desc: "Human-machine collaboration, automation ethics, and workforce readiness."
     }
   ];
 
-  // Micro navigation engine tracking layout shifts smoothly
   const handleScroll = (direction) => {
     if (scrollContainerRef.current) {
       const scrollAmount = 320; 
@@ -63,7 +61,6 @@ export default function StudentPathway() {
   return (
     <section className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-24 relative z-10 overflow-hidden">
       
-      {/* SECTION HEADER CONTROL CLUSTER */}
       <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-6">
         <div className="space-y-3 max-w-3xl">
           <span className="text-[11px] font-extrabold tracking-widest uppercase block text-red-500">
@@ -77,7 +74,6 @@ export default function StudentPathway() {
           </p>
         </div>
 
-        {/* CONTROLS ACCELERATOR ARROWS */}
         <div className="hidden sm:flex items-center space-x-3">
           <button 
             onClick={() => handleScroll('left')}
@@ -96,9 +92,7 @@ export default function StudentPathway() {
         </div>
       </div>
 
-      {/* CORE HORIZONTAL TIMELINE WORKSPACE FRAMEWORK */}
       <div className="relative w-full">
-        {/* Connection Horizontal String Line Layer */}
         <div className="ptl-timeline-bridge hidden lg:block" />
 
         <div 
@@ -106,15 +100,12 @@ export default function StudentPathway() {
           className="ptl-pathway-scroll-mesh snap-x snap-mandatory"
         >
           {pathwaySteps.map((step) => (
-            /* Outer Wrapper that coordinates the conic dynamic spinning border structure */
             <div 
               key={step.id} 
               className="ptl-pathway-card-wrapper snap-start group"
             >
-              {/* Inner card surface isolating layout alignment */}
               <div className="ptl-pathway-card-inner p-6 flex flex-col justify-between h-full min-h-[220px]">
                 
-                {/* Node Indicator Line Attachment Pin */}
                 <div className="flex items-center justify-between">
                   <div className="ptl-node-pulse" />
                   <span className="ptl-step-index text-2xl font-black text-gray-300 tracking-tighter">
@@ -122,7 +113,6 @@ export default function StudentPathway() {
                   </span>
                 </div>
 
-                {/* Text Meta Descriptions Structure */}
                 <div className="space-y-3 mt-6">
                   <h3 className="ptl-step-title text-xl font-bold tracking-tight text-gray-900 transition-colors duration-200">
                     {step.title}

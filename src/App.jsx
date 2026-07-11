@@ -1,10 +1,10 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import './styles/Global.css';
-import Navbar from './pages/Navbar';
-import LandingPage from './pages/Landing';
-import AboutUsPage from './pages/AboutUs';
-import ContactUsPage from './pages/ContactUs';
-import Footer from './pages/Footer';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import "./styles/Global.css";
+import Navbar from "./pages/Navbar";
+import LandingPage from "./pages/Landing";
+import AboutUsPage from "./pages/AboutUs";
+import ContactUsPage from "./pages/ContactUs";
+import Footer from "./pages/Footer";
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
 
         <Navbar />
 
-        <div className="relative z-10 pt-32 sm:pt-36 lg:pt-35">
+        <div className="relative z-10 pt-35 sm:pt-36 lg:pt-15">
           <Routes>
             <Route path="/" element={<LandingPage />} />
             <Route path="/about-us" element={<AboutUsPage />} />
